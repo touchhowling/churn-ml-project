@@ -1,0 +1,82 @@
+{
+  "n_rows": 7044,
+  "churn_rate": 0.2934,
+  "results": {
+    "Logistic Regression": {
+      "accuracy": 0.6962,
+      "precision": 0.4883,
+      "recall": 0.7554,
+      "f1": 0.5932,
+      "roc_auc": 0.7713
+    },
+    "Decision Tree": {
+      "accuracy": 0.6615,
+      "precision": 0.4544,
+      "recall": 0.7724,
+      "f1": 0.5722,
+      "roc_auc": 0.7583
+    },
+    "K-Nearest Neighbors": {
+      "accuracy": 0.7317,
+      "precision": 0.5738,
+      "recall": 0.3293,
+      "f1": 0.4185,
+      "roc_auc": 0.7205
+    },
+    "Random Forest": {
+      "accuracy": 0.7225,
+      "precision": 0.5259,
+      "recall": 0.54,
+      "f1": 0.5329,
+      "roc_auc": 0.759
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.753,
+      "precision": 0.6217,
+      "recall": 0.4019,
+      "f1": 0.4882,
+      "roc_auc": 0.7712
+    }
+  },
+  "best_model": "Logistic Regression",
+  "best_metrics": {
+    "accuracy": 0.6962,
+    "precision": 0.4883,
+    "recall": 0.7554,
+    "f1": 0.5932,
+    "roc_auc": 0.7713
+  },
+  "feature_importance_model": "Random Forest",
+  "top_features": {
+    "TotalCharges": 0.1553,
+    "MonthlyCharges": 0.1512,
+    "tenure": 0.1453,
+    "Contract_Two year": 0.1277,
+    "Contract_One year": 0.0538,
+    "InternetService_Fiber optic": 0.0415,
+    "PaymentMethod_Electronic check": 0.0287,
+    "PaperlessBilling_Yes": 0.0255,
+    "Partner_Yes": 0.0244,
+    "gender_Male": 0.0241,
+    "Dependents_Yes": 0.0229,
+    "OnlineSecurity_Yes": 0.0203
+  },
+  "business": {
+    "avg_monthly_charge": 66.12,
+    "assumed_clv_months": 18,
+    "estimated_clv": 1190.24,
+    "retention_offer_cost_per_customer": 39.67,
+    "assumed_save_rate": 0.3,
+    "test_set_size": 1409,
+    "true_positives": 312,
+    "false_positives": 327,
+    "false_negatives": 101,
+    "customers_targeted": 639,
+    "estimated_customers_saved": 93.6,
+    "revenue_saved": 111406.06,
+    "campaign_cost": 25352.02,
+    "net_benefit": 86054.04,
+    "roi": 3.39
+  },
+  "classification_report": "              precision    recall  f1-score   support\n\n    Retained       0.87      0.67      0.76       996\n     Churned       0.49      0.76      0.59       413\n\n    accuracy                           0.70      1409\n   macro avg       0.68      0.71      0.68      1409\nweighted avg       0.76      0.70      0.71      1409\n"
+}
